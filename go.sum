@@ -16,8 +16,8 @@ github.com/aws/aws-sdk-go-v2/internal/endpoints/v2 v2.8.12 h1:lqSi8qvAnKC1vfosIm
 github.com/aws/aws-sdk-go-v2/internal/endpoints/v2 v2.8.12/go.mod h1:rqPQE2vqkW9YHx5+Gp55sx1wsTM4xtGQLl+TKMjxxrs=
 github.com/aws/aws-sdk-go-v2/internal/v4a v1.5.12 h1:uvX2yaL+aMjkmnrLPPlR/zwjoKFRMoNhhJfeGjfk6qc=
 github.com/aws/aws-sdk-go-v2/internal/v4a v1.5.12/go.mod h1:dicT+2eNhHHqGkxHO7LoXw3QghIUGuzgdmFqaSTopgI=
-github.com/aws/aws-sdk-go-v2/service/apigateway v1.52.9 h1:VYNZI0mt6b18sJX1T6jF9oWUO9Kj0m/fOOLPk9nKyWk=
-github.com/aws/aws-sdk-go-v2/service/apigateway v1.52.9/go.mod h1:HK+nhn9kUsy3xl34LXQs4HRQoCQiofFqJXv1gbsoLso=
+github.com/aws/aws-sdk-go-v2/service/apigateway v1.53.0 h1:UdpUEegIKI5IhEhmHOrhzk00RPTkHbG1VLXVHA20oaY=
+github.com/aws/aws-sdk-go-v2/service/apigateway v1.53.0/go.mod h1:HK+nhn9kUsy3xl34LXQs4HRQoCQiofFqJXv1gbsoLso=
 github.com/aws/aws-sdk-go-v2/service/autoscaling v1.82.0 h1:7wV/kVAJ60MmIyuphnKxuWK1mhBbU5poIhI1vFwfV2Y=
 github.com/aws/aws-sdk-go-v2/service/autoscaling v1.82.0/go.mod h1:etSpJIFdB1KtzvovEmoM0o4aRGbiA4LLN9MEIcUIdys=
 github.com/aws/aws-sdk-go-v2/service/cloudfront v1.75.6 h1:CH7n5Ayw82vvxmdnaSZqW6kG7iyRBZz078UMvDuCC0k=
