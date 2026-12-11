@@ -11,7 +11,7 @@ require (
 	github.com/aws/aws-sdk-go-v2/service/apigateway v1.53.0
 	github.com/aws/aws-sdk-go-v2/service/autoscaling v1.82.2
 	github.com/aws/aws-sdk-go-v2/service/cloudfront v1.75.6
-	github.com/aws/aws-sdk-go-v2/service/costexplorer v1.74.9
+	github.com/aws/aws-sdk-go-v2/service/costexplorer v1.75.2
 	github.com/aws/aws-sdk-go-v2/service/ec2 v1.347.0
 	github.com/aws/aws-sdk-go-v2/service/ecs v1.106.2
 	github.com/aws/aws-sdk-go-v2/service/eks v1.105.6

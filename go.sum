@@ -22,8 +22,8 @@ github.com/aws/aws-sdk-go-v2/service/autoscaling v1.82.2 h1:CGAZ5KnPklNZt+Y2jLX5
 github.com/aws/aws-sdk-go-v2/service/autoscaling v1.82.2/go.mod h1:ywIBa2BpWNMNp9Ns+r2lhqv8Zda4trLMOfwgtqSMYJM=
 github.com/aws/aws-sdk-go-v2/service/cloudfront v1.75.6 h1:CH7n5Ayw82vvxmdnaSZqW6kG7iyRBZz078UMvDuCC0k=
 github.com/aws/aws-sdk-go-v2/service/cloudfront v1.75.6/go.mod h1:Ppf8VhHuRMktRKXtIL/WTjApqzOfYgRHRAZl/+mb9o0=
-github.com/aws/aws-sdk-go-v2/service/costexplorer v1.74.9 h1:VcaFYDUGtfA5hPpGrWYnrlFcngwHMTdUh2z7yKefkyc=
-github.com/aws/aws-sdk-go-v2/service/costexplorer v1.74.9/go.mod h1:FxJj3LoSxba3ra/jSWGYbppH1I1fcmnVZCHwcWfcfv4=
+github.com/aws/aws-sdk-go-v2/service/costexplorer v1.75.2 h1:LcqyJZeCBuB5T4lEAv64mRh/Er7XSYCTSdklLqB7dV0=
+github.com/aws/aws-sdk-go-v2/service/costexplorer v1.75.2/go.mod h1:LWA4qYp5MOUjos13kR/msD93lOcW0BhXtUsAR3Eb+6A=
 github.com/aws/aws-sdk-go-v2/service/ec2 v1.347.0 h1:g+2QZq6gbCn/jhTY7YsXflh+WlbX/zH/2bzKMlXuv3M=
 github.com/aws/aws-sdk-go-v2/service/ec2 v1.347.0/go.mod h1:uMJiOkxaT3pV+LAeAvEaXToZ2x3nEnN53HnPdj+pcNo=
 github.com/aws/aws-sdk-go-v2/service/ecs v1.106.2 h1:PXz4oW9ZDyZWSrxQMkBXIPQc93R0uTwuWAlTIMYzYjs=
