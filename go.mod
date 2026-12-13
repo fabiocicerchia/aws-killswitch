@@ -8,7 +8,7 @@ require (
 	github.com/aws/aws-lambda-go v1.55.1
 	github.com/aws/aws-sdk-go-v2 v1.49.0
 	github.com/aws/aws-sdk-go-v2/config v1.33.21
-	github.com/aws/aws-sdk-go-v2/service/apigateway v1.53.0
+	github.com/aws/aws-sdk-go-v2/service/apigateway v1.53.3
 	github.com/aws/aws-sdk-go-v2/service/autoscaling v1.82.2
 	github.com/aws/aws-sdk-go-v2/service/cloudfront v1.75.6
 	github.com/aws/aws-sdk-go-v2/service/costexplorer v1.75.2
