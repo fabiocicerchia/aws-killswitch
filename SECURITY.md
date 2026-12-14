@@ -7,7 +7,7 @@
 | latest   | ✅        |
 | < latest | ❌        |
 
-Only the latest release of `fabiocicerchia-aws-killswitch` receives security fixes.
+Only the latest release of `aws-killswitch` receives security fixes.
 
 ## Reporting a vulnerability
 
