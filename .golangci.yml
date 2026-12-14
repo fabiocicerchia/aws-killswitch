@@ -4,18 +4,33 @@ linters:
   default: standard
   enable:
     - bodyclose
-    - contextcheck      # FC-GO-009
+    - errcheck
     - errorlint         # FC-GO-005 - catches == on errors and missing %w
+    # The two cheap rule-enforcers, on top of the thin bug-finding set.
+    # `wrapcheck` was considered and rejected as too noisy; `sloglint` is inert
+    # on a logrus codebase.
+    - forbidigo         # FC-GEN-055 - time.Now, os.Getenv only in the root
     - godox             # FC-GEN-010 - no TODO/FIXME/HACK markers
-    - forbidigo         # FC-GEN-055 - blocks time.Now, os.Getenv outside the root
+    - gosec
+    - govet
+    - ineffassign
+    - misspell
+    - revive
+    - staticcheck
+    - unused
+
+    # House set, adopted across the Go repos (aws-killswitch, expiry-radar,
+    # sci-disclose) after this file was written, and brought back here so the
+    # next sync does not strip it from them again.
+    - contextcheck      # FC-GO-009
     - noctx             # FC-GEN-032
     - nilerr
     - errname
     - exhaustive
     - gocritic
-    - lll               # FC-GEN-045 - 120 columns. gofmt does not wrap, so
-                        # nothing else here holds the line.
-    - revive
+    # FC-GEN-045 - 120 columns. gofmt does not wrap, so nothing else here
+    # holds the line.
+    - lll
     - testifylint
     - unconvert
     - unparam
@@ -48,13 +63,12 @@ linters:
 
   exclusions:
     rules:
+      # Tests may freeze the clock directly.
       - path: _test\.go
-        linters:
-          - errcheck
-          - forbidigo      # tests may freeze the clock directly
+        linters: [errcheck, gosec, forbidigo]
+      # main/cmd is where env *is* read once and a clock *is* constructed.
       - path: (^|/)(main|cmd)/
-        linters:
-          - forbidigo      # composition root reads env and the clock
+        linters: [forbidigo]
 
 issues:
   # Report every finding. The defaults stop at three issues per message and
@@ -70,4 +84,4 @@ formatters:
   settings:
     goimports:
       local-prefixes:
-        - github.com/fabiocicerchia/aws-killswitch   # FC-GO-001 - set per repo
+        - github.com/fabiocicerchia/aws-killswitch   # FC-GO-001 - rendered per repo by check-drift.sh
