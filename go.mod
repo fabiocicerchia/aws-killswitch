@@ -9,7 +9,7 @@ require (
 	github.com/aws/aws-sdk-go-v2 v1.49.1
 	github.com/aws/aws-sdk-go-v2/config v1.33.21
 	github.com/aws/aws-sdk-go-v2/service/apigateway v1.53.3
-	github.com/aws/aws-sdk-go-v2/service/autoscaling v1.82.2
+	github.com/aws/aws-sdk-go-v2/service/autoscaling v1.83.1
 	github.com/aws/aws-sdk-go-v2/service/cloudfront v1.75.6
 	github.com/aws/aws-sdk-go-v2/service/costexplorer v1.76.0
 	github.com/aws/aws-sdk-go-v2/service/ec2 v1.352.0
